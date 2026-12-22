@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE, seo, perfil, servicios, faq, cta } from '../data/site';
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
   title?: string;
@@ -160,6 +161,7 @@ const grafo = {
 <!doctype html>
 <html lang="es-AR">
   <head>
+    <Analytics />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
