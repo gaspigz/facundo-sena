@@ -1,4 +1,5 @@
 ---
+import Analytics from '@vercel/analytics/astro';
 import '../styles/global.css';
 import { SITE, seo, perfil, servicios, faq, cta } from '../data/site';
 
@@ -202,6 +203,7 @@ const grafo = {
   <body>
     <div class="grain" aria-hidden="true"></div>
     <slot />
+    <Analytics />
 
     <script>
       // Revelado progresivo, una sola vez por elemento.
